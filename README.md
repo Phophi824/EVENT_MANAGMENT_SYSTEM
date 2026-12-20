@@ -146,3 +146,18 @@ The event_management.sql database export.
 This README.md user guide.
 
 A screenshots folder containing clearly labelled evidence of the required functionality.
+
+screen shots 
+<img width="1920" height="961" alt="image" src="https://github.com/user-attachments/assets/dbb3b81b-3b38-4439-b783-d524897b1cae" />
+<img width="1920" height="901" alt="image" src="https://github.com/user-attachments/assets/2b60f2dc-3d4e-4ecb-be75-7a56a97bf982" />
+<img width="1920" height="960" alt="image" src="https://github.com/user-attachments/assets/f0bd87ca-bd88-4340-87d1-64dca085ada4" />
+<img width="1920" height="958" alt="image" src="https://github.com/user-attachments/assets/95b9b92d-859d-4e5f-9b44-5c281b3cff43" />
+<img width="1920" height="961" alt="image" src="https://github.com/user-attachments/assets/f6b75ef7-2b4a-45cd-ae7d-89c70ddf57ec" />
+<img width="1920" height="963" alt="image" src="https://github.com/user-attachments/assets/5c3cad03-5b68-4c63-a77b-82736f74c5dc" />
+
+
+
+
+
+
+
