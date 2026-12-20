@@ -42,7 +42,7 @@ Username: root
 
 Password: blank (the default XAMPP configuration)
 
-8. Open the application at http://localhost/EVENT_MANAGMENT/
+8. Open the application at http://localhost/EVENT_MANAGMENT_SYSTEM/register.php
 If your MySQL username or password differs from these defaults, update the connection settings accordingly
 5. How to Use the System
 
