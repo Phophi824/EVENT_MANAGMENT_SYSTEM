@@ -1,0 +1,465 @@
+
+/* Global styles */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --page-bg: #080d1b;
+    --nav-bg: #10182f;
+    --card-bg: #111a32;
+    --input-bg: #0c1530;
+    --border: #202d4d;
+    --text: #e5edff;
+    --muted: #9db8ed;
+    --blue: #25385d;
+    --blue-hover: #304975;
+    --success-bg: #102b2a;
+    --success-text: #b8f5dc;
+    --error-bg: #3b1824;
+    --error-text: #fecdd3;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    font-family: Arial, sans-serif;
+    background: var(--page-bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: var(--text);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 21px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+/* Forms and cards */
+.form-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 28px;
+    background: var(--card-bg);
+    border: 1px solid #182441;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* Labels and inputs */
+label {
+    display: block;
+    margin: 14px 0 6px;
+    color: var(--muted);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--input-bg);
+    color: var(--text);
+    font: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #8295b8;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #496ca8;
+    outline-offset: 1px;
+    border-color: #648bd0;
+}
+
+/* Buttons */
+button,
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 9px 14px;
+    border: 1px solid #2b3c60;
+    border-radius: 7px;
+    background: var(--blue);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+    background: var(--blue-hover);
+}
+
+/* Links */
+a {
+    color: #8bb7ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c2d9ff;
+    text-decoration: underline;
+}
+
+/* Feedback messages */
+.error {
+    padding: 10px 12px;
+    background: var(--error-bg);
+    color: var(--error-text);
+    border: 1px solid #63283a;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.success,
+.success-message {
+    padding: 10px 12px;
+    background: var(--success-bg);
+    color: var(--success-text);
+    border: 1px solid #17433d;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+/* Images */
+#imagePreview {
+    display: block;
+    max-width: 100%;
+    max-height: 220px;
+    margin-top: 15px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#imagePreview[hidden] {
+    display: none;
+}
+
+/* Login and registration two-column layout.
+   Use these classes in the login page HTML. */
+.auth-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    align-items: stretch;
+}
+
+.auth-layout .form-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.welcome-panel {
+    padding: 24px;
+    background: var(--card-bg);
+    border: 1px solid #182441;
+    border-radius: 10px;
+}
+
+.welcome-panel h2 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.welcome-panel p,
+.welcome-panel li {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.welcome-panel ul {
+    padding-left: 18px;
+}
+
+.form-container p:last-child {
+    margin-top: 18px;
+}
+
+/* Mobile screens */
+
+@media (max-width: 600px) {
+    .event-card {
+        padding: 18px;
+    }
+
+    .event-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .site-nav {
+        margin: -16px -12px 16px;
+        padding: 12px 16px;
+    }
+}
+
+    .form-container {
+        padding: 22px;
+        margin: 16px auto;
+    }
+
+    .auth-layout {
+        grid-template-columns: 1fr;
+        margin: 16px auto;
+    }
+
+    .welcome-panel {
+        padding: 20px;
+    }
+
+    .dashboard-container {
+    width:100%;
+    max-width: 1050px ;
+    margin: 35px auto ;
+    padding: 32px ;
+    background: #111b33 ;
+    border: 1px solid #202d4a;
+    border-radius: 14px ;
+    color: #f1f5f9 ;
+}
+
+.dashboard-nav {
+    display: flex ;
+    flex-wrap: wrap ;
+    align-items:center;
+    gap: 10px ;
+    padding: 20px 0 ;
+}
+
+.dashboard-nav .nav-link {
+    width: auto ;
+    margin: 0 ;
+    padding: 10px 15px ;
+    border-radius: 7px ;
+    background: #1a2742 ;
+    color: #dbeafe ;
+    text-decoration: none ;
+}
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+
+
+
+
+/* Event cards */
+.event-card {
+    background: #172440;
+    border: 1px solid #2b3b5c;
+    border-radius: 12px;
+    padding: 24px;
+    color: #f1f5f9;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    min-width: 0;
+}
+
+.event-card-header {
+    border-bottom: 1px solid #2b3b5c;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+}
+
+.event-card-header h3 {
+    color: #ffffff;
+    font-size: 1.35rem;
+    margin: 10px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.event-label {
+    display: inline-block;
+    background: #263b61;
+    color: #bfdbfe;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 5px 9px;
+    border-radius: 5px;
+}
+
+.event-details p {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 14px 0;
+}
+
+.event-details strong {
+    color: #93c5fd;
+    font-size: 0.85rem;
+}
+
+.event-details span {
+    color: #f1f5f9;
+    overflow-wrap: anywhere;
+}
+
+.event-description {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+.event-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #2b3b5c;
+    padding-top: 18px;
+    margin-top: 18px;
+}
+
+.event-actions .nav-link {
+    display: inline-block;
+}
+
+.delete-event-form {
+    margin: 0;
+}
+
+.delete-button {
+    background: #dc2626;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.delete-button:hover {
+    background: #b91c1c;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: #172440;
+    border: 1px dashed #405477;
+    border-radius: 12px;
+}
+
+.dashboard-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    padding-top: 28px;
+    margin-top: 30px;
+    border-top: 1px solid #263653;
+}
+
+@media (max-width: 600px) {
+    .event-card {
+        padding: 18px;
+    }
+
+    .event-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+/* ===== Navigation bar ===== */
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    /* cancel the body padding so the bar spans the full width */
+    margin: -30px -16px 30px;
+    padding: 14px 24px;
+    background: #0e1528;
+    border-bottom: 1px solid #151f3a;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.nav-brand {
+    margin-right: 4px;
+    color: #4f9bff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.nav-item,
+.nav-user {
+    color: #6ea8ff;
+    font-size: 13px;
+}
+
+.nav-brand:hover,
+.nav-item:hover {
+    color: #a8cbff;
+    text-decoration: none;
+}
+
+/* Small rounded buttons (Login, Register, Logout) */
+.nav-btn {
+    display: inline-block;
+    margin: 0;
+    padding: 7px 13px;
+    border: 1px solid #2b3c60;
+    border-radius: 7px;
+    background: #1a2742;
+    color: #e5edff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.nav-btn:hover {
+    background: #243659;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Maroon Logout button */
+.nav-btn-logout {
+    background: #2b1623;
+    border-color: #4a2433;
+}
+
+.nav-btn-logout:hover {
+    background: #4a2433;
+}
+
+
